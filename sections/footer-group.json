@@ -19,10 +19,18 @@
           "settings": {
             "show_social": true
           }
+        },
+        "text_JLBwWJ": {
+          "type": "text",
+          "settings": {
+            "heading": "COME SEE US",
+            "subtext": "<p>8050 NIMBUS AVE. BEAVERTON OR</p><p>PHONE: 971-441-1004</p><p>www.beavertonskirentals.com</p>"
+          }
         }
       },
       "block_order": [
-        "brand_information_iXnyPG"
+        "brand_information_iXnyPG",
+        "text_JLBwWJ"
       ],
       "settings": {
         "color_scheme": "scheme-1",
