@@ -12,7 +12,7 @@
     "retro_ticker": {
       "type": "retro-ticker",
       "settings": {
-        "message": "★ Winter 2026–27 season rentals open ★ Free mid-season size swap ★ Fitted by real technicians ★ 45 min to Mt. Hood ★ Daily rentals coming soon",
+        "message": "★ OUR STORE IS OPEN! DEC.4th 2026★ Full Kit Ski & Snowboard RENTALS! ★ Fitted by real technicians ★ 45 min to Mt. Hood ★ Skis & Snowboards for sale!",
         "speed": 26
       }
     },
@@ -292,8 +292,8 @@
         "q1": {
           "type": "qa",
           "settings": {
-            "question": "What if my kid grows mid-season?",
-            "answer": "Bring the setup in and we'll re-fit them into the next size up. Included in every rental."
+            "question": "Do you offer waxes & tunes?",
+            "answer": "Sure do! Stop by and get your skis ready for the season."
           }
         },
         "q2": {
@@ -306,29 +306,29 @@
         "q3": {
           "type": "qa",
           "settings": {
-            "question": "Do I need to know their boot size?",
-            "answer": "Nope. Give us your best guess online — we measure and fit properly at the appointment."
+            "question": "Do you sell Skis & Snowboards?",
+            "answer": "Yes, and we have great deals for the holidays!"
           }
         },
         "q4": {
           "type": "qa",
           "settings": {
-            "question": "What if the gear gets damaged?",
-            "answer": "Normal wear from a winter of skiing is expected. Damage terms are spelled out in the rental agreement you sign at fitting."
+            "question": "Where are is Beaverton Ski Rentals located?",
+            "answer": "8050 Nimbus Ave. Beaverton OR."
           }
         },
         "q5": {
           "type": "qa",
           "settings": {
-            "question": "Can I rent for more than one kid?",
-            "answer": "Yes — add a package per child and enter each kid's fitting details separately at checkout."
+            "question": "What are your Hours?",
+            "answer": "M-TH-FRI: 10am - 6:30pm\nSAT-SUN: 7am - 6:30pm"
           }
         },
         "q6": {
           "type": "qa",
           "settings": {
             "question": "When do daily rentals open?",
-            "answer": "We're building them now. Join the notify list and you'll hear the moment booking goes live."
+            "answer": "Daily rentals are open at our shop. Skis & snowboards available for kids and adults."
           }
         }
       },
