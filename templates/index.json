@@ -321,7 +321,7 @@
           "type": "qa",
           "settings": {
             "question": "What are your Hours?",
-            "answer": "M-TH-FRI: 10am - 6:30pm\nSAT-SUN: 7am - 6:30pm"
+            "answer": "M-TH-FRI: 10am - 6:30pm\nSAT-SUN: 10am - 6:30pm"
           }
         },
         "q6": {
