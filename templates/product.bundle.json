@@ -36,9 +36,7 @@
         },
         "wow_product_options_product_option_Ry7YTU": {
           "type": "shopify://apps/wow-product-options/blocks/product_option/1fdbe2f6-2b53-4646-b8e5-0c0f47e39f41",
-          "settings": {
-            "product_Wow": "{{product}}"
-          }
+          "settings": {}
         },
         "variant_picker": {
           "type": "variant_picker",
@@ -110,6 +108,146 @@
         "padding_bottom": 0
       }
     },
+    "featured_product_UBLAp8": {
+      "type": "featured-product",
+      "blocks": {
+        "text_TYbNte": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_KjWp7i": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_MfhYUH": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_xFW8cN": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_AfptNp": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_UEE6dk": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_TGEH8N": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_TYbNte",
+        "title_KjWp7i",
+        "price_MfhYUH",
+        "variant_picker_xFW8cN",
+        "quantity_selector_AfptNp",
+        "buy_buttons_UEE6dk",
+        "share_TGEH8N"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "adult-ski-package-daily",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_aB3hXh": {
+      "type": "featured-product",
+      "blocks": {
+        "text_JdbBrA": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_3cMX4Q": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2"
+          }
+        },
+        "price_xYTwyG": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_qhpU4K": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_KYcXBy": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_yTfYx8": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_hRFGJg": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_JdbBrA",
+        "title_3cMX4Q",
+        "price_xYTwyG",
+        "variant_picker_qhpU4K",
+        "quantity_selector_KYcXBy",
+        "buy_buttons_yTfYx8",
+        "share_hRFGJg"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "adult-snowboard-daily-rental-package",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "related-products": {
       "type": "related-products",
       "settings": {
@@ -132,6 +270,8 @@
   "order": [
     "main",
     "disclosures",
+    "featured_product_UBLAp8",
+    "featured_product_aB3hXh",
     "related-products"
   ]
 }
