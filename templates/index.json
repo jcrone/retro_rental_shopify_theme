@@ -83,64 +83,30 @@
     "retro_packages": {
       "type": "retro-packages",
       "blocks": {
-        "p1": {
-          "type": "package",
-          "settings": {
-            "featured": true,
-            "flag": "Most popular",
-            "label": "Rental No. 01",
-            "title": "Kids Season Package",
-            "subtitle": "Skis · Boots · Poles",
-            "features": "Junior skis sized to height & ability\nBoots fitted in store\nPoles included\nFree mid-season size exchange\nBindings tested & set to spec",
-            "product": "kids-season-rental-package",
-            "price_text": "Price $175",
-            "price_suffix": "/season",
-            "button_label": "Reserve This",
-            "button_link": ""
-          }
-        },
-        "p2": {
+        "package_TDN7CQ": {
           "type": "package",
           "settings": {
             "featured": false,
             "flag": "",
-            "label": "Rental No. 02",
-            "title": "Kid Skis Only",
-            "subtitle": "Skis Only",
-            "features": "Junior skis sized to height & ability\nBoots adjusted to skis\nFree mid-season size exchange",
-            "product": "kid-skis-only-season-rentals",
-            "price_text": "Price $149.99",
-            "price_suffix": "/season",
+            "label": "Adult Daily Rental",
+            "title": "Adult Ski Package Daily",
+            "subtitle": "Skis · Boots",
+            "features": "Adult ski package for daily rental\nChoose ski length and boot size",
+            "product": "adult-ski-package-daily",
+            "price_text": "Price TBD",
+            "price_suffix": "/ day",
             "button_label": "Reserve This",
-            "button_link": ""
-          }
-        },
-        "p3": {
-          "type": "package",
-          "settings": {
-            "featured": false,
-            "flag": "",
-            "label": "Add-On",
-            "title": "Season Helmet",
-            "subtitle": "Add to any rental",
-            "features": "Adjustable junior fit\nCertified & sanitized\nSwaps with the size exchange",
-            "product": "",
-            "price_text": "Price $38",
-            "price_suffix": "/season",
-            "button_label": "Add A Helmet",
             "button_link": ""
           }
         }
       },
       "block_order": [
-        "p1",
-        "p2",
-        "p3"
+        "package_TDN7CQ"
       ],
       "settings": {
         "pill": "★ The Packages",
-        "heading": "Grab your season pass to not renting twice.",
-        "text": "Every rental runs the full winter and includes a free size exchange if your kid outgrows their setup halfway through."
+        "heading": "Ski and Ride all Day",
+        "text": "Every rental runs the full day and return the next."
       }
     },
     "retro_fitting": {
@@ -246,7 +212,7 @@
           "type": "item",
           "settings": {
             "title": "Adult ski packages",
-            "tag": "Coming soon"
+            "tag": "rent now"
           }
         },
         "i2": {
