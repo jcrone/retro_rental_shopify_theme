@@ -83,6 +83,22 @@
     "retro_packages": {
       "type": "retro-packages",
       "blocks": {
+        "package_UQrqwg": {
+          "type": "package",
+          "settings": {
+            "featured": false,
+            "flag": "",
+            "label": "Adult Daily Rental",
+            "title": "Adult Snowboard Daily Rental Package",
+            "subtitle": "Snowboard · Boots",
+            "features": "Snowboard sized to your height and ability\nBoots fitted in store",
+            "product": "adult-snowboard-daily-rental-package",
+            "price_text": "Price TBD",
+            "price_suffix": "/ day",
+            "button_label": "Reserve This",
+            "button_link": ""
+          }
+        },
         "package_TDN7CQ": {
           "type": "package",
           "settings": {
@@ -101,6 +117,7 @@
         }
       },
       "block_order": [
+        "package_UQrqwg",
         "package_TDN7CQ"
       ],
       "settings": {
