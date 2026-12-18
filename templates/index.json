@@ -83,16 +83,16 @@
     "retro_packages": {
       "type": "retro-packages",
       "blocks": {
-        "package_nRp9Tm": {
+        "package_CmpxtD": {
           "type": "package",
           "settings": {
             "featured": false,
             "flag": "",
-            "label": "Rental No. 01",
-            "title": "Full Season Package",
+            "label": "Kid skis daily rental",
+            "title": "Kid skis daily rental",
             "subtitle": "Skis · Boots · Poles",
             "features": "Junior skis sized to height & ability\nBoots fitted in store\nPoles included\nFree mid-season size exchange\nBindings tested & set to spec",
-            "product": "",
+            "product": "daily-kids-ski-rental-package",
             "price_text": "Price TBD",
             "price_suffix": "/ season",
             "button_label": "Reserve This",
@@ -133,7 +133,7 @@
         }
       },
       "block_order": [
-        "package_nRp9Tm",
+        "package_CmpxtD",
         "package_UQrqwg",
         "package_TDN7CQ"
       ],
@@ -253,14 +253,14 @@
           "type": "item",
           "settings": {
             "title": "Snowboard & boots",
-            "tag": "Coming soon"
+            "tag": "Rent Now"
           }
         },
         "i3": {
           "type": "item",
           "settings": {
             "title": "Helmets & Goggles",
-            "tag": "Coming soon"
+            "tag": "Buy Now"
           }
         },
         "i4": {
