@@ -176,7 +176,8 @@
         "enable_video_looping": false,
         "padding_top": 36,
         "padding_bottom": 36
-      }
+      },
+      "disabled": true
     },
     "featured_product_aB3hXh": {
       "type": "featured-product",
@@ -246,7 +247,8 @@
         "enable_video_looping": false,
         "padding_top": 36,
         "padding_bottom": 36
-      }
+      },
+      "disabled": true
     },
     "related-products": {
       "type": "related-products",

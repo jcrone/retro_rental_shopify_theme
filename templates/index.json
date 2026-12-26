@@ -28,13 +28,13 @@
         "height": 560,
         "focus_x_mobile": 90,
         "focus_y_mobile": 100,
-        "kicker": "★ DAILY Rentals · Winter 2026–27",
-        "heading": "All Daily Rentals",
-        "heading_accent": "Buy one Get One Half OFF!",
-        "lead": "From now til the NEW YEAR make one daily rental, get another half off!",
-        "note": "Half off second daily rental of equal or lesser value. Available til 01/01/2027.",
-        "button_1_label": "Reserve NOW",
-        "button_1_link": "shopify://collections/all",
+        "kicker": "★ Daily Rentals · Winter 2026–27",
+        "heading": "Daily Rentals",
+        "heading_accent": "Book Online!",
+        "lead": "Skis or snowboard, for one day or several. Pick your dates, choose your package, and pick it up in Beaverton.",
+        "note": "Pick up from 10 AM. Return by 6:30 PM on your last day.",
+        "button_1_label": "Book Now",
+        "button_1_link": "/apps/rentals/book",
         "button_2_label": "How It Works",
         "button_2_link": "#shopify-section-retro_steps"
       }
@@ -88,15 +88,15 @@
           "settings": {
             "featured": false,
             "flag": "",
-            "label": "Kid skis daily rental",
-            "title": "Kid skis daily rental",
+            "label": "Junior Daily Rental",
+            "title": "Junior Ski Package",
             "subtitle": "Skis · Boots · Poles",
-            "features": "Junior skis sized to height & ability\nBoots fitted in store\nPoles included\nFree mid-season size exchange\nBindings tested & set to spec",
-            "product": "daily-kids-ski-rental-package",
-            "price_text": "Price TBD",
-            "price_suffix": "/ season",
-            "button_label": "Reserve This",
-            "button_link": ""
+            "features": "Skis under 130 cm, usually age 11 and below\nBoots fitted in store\nPoles included\nBindings tested & set to spec",
+            "product": "",
+            "price_text": "$30",
+            "price_suffix": "/ day",
+            "button_label": "Book Now",
+            "button_link": "/apps/rentals/book"
           }
         },
         "package_UQrqwg": {
@@ -105,14 +105,14 @@
             "featured": false,
             "flag": "",
             "label": "Adult Daily Rental",
-            "title": "Adult Snowboard Daily Rental Package",
+            "title": "Adult Snowboard Package",
             "subtitle": "Snowboard · Boots",
             "features": "Snowboard sized to your height and ability\nBoots fitted in store",
-            "product": "adult-snowboard-daily-rental-package",
-            "price_text": "Price TBD",
+            "product": "",
+            "price_text": "$35",
             "price_suffix": "/ day",
-            "button_label": "Reserve This",
-            "button_link": ""
+            "button_label": "Book Now",
+            "button_link": "/apps/rentals/book"
           }
         },
         "package_TDN7CQ": {
@@ -121,14 +121,14 @@
             "featured": false,
             "flag": "",
             "label": "Adult Daily Rental",
-            "title": "Adult Ski Package Daily",
+            "title": "Adult Ski Package",
             "subtitle": "Skis · Boots",
-            "features": "Adult ski package for daily rental\nChoose ski length and boot size",
-            "product": "adult-ski-package-daily",
-            "price_text": "Price TBD",
+            "features": "Skis sized to your height and ability\nBoots fitted in store\nBindings tested & set to spec",
+            "product": "",
+            "price_text": "$45",
             "price_suffix": "/ day",
-            "button_label": "Reserve This",
-            "button_link": ""
+            "button_label": "Book Now",
+            "button_link": "/apps/rentals/book"
           }
         }
       },
@@ -140,7 +140,7 @@
       "settings": {
         "pill": "★ The Packages",
         "heading": "Ski and Ride all Day",
-        "text": "Every rental runs the full day and return the next."
+        "text": "Pick your days and sizes online, then pick up in Beaverton. Return by 6:30 PM on your last day."
       }
     },
     "retro_fitting": {
@@ -199,32 +199,32 @@
           "type": "step",
           "settings": {
             "number": "01",
-            "title": "Reserve online",
-            "text": "Pick a package, enter your kid's fitting details, pay for the season in full."
+            "title": "Pick your days",
+            "text": "Choose one day or several, and see what is free."
           }
         },
         "s2": {
           "type": "step",
           "settings": {
             "number": "02",
-            "title": "Book the fitting",
-            "text": "We email you to schedule a fitting appointment at the Beaverton shop."
+            "title": "Add your renters",
+            "text": "Choose a package and sizes for everyone in your group."
           }
         },
         "s3": {
           "type": "step",
           "settings": {
             "number": "03",
-            "title": "Ski all winter",
-            "text": "Gear lives at your house all season. Growth spurt? Bring it in and swap."
+            "title": "Pick up in Beaverton",
+            "text": "Come by from 10 AM. A technician checks the fit before you go."
           }
         },
         "s4": {
           "type": "step",
           "settings": {
             "number": "04",
-            "title": "Return in spring",
-            "text": "Drop it back by the season return date. We handle the tune and the storage."
+            "title": "Bring it back",
+            "text": "Return your gear by 6:30 PM on your last day."
           }
         }
       },
@@ -236,7 +236,7 @@
       ],
       "settings": {
         "pill": "★ How It Works",
-        "heading": "Four steps to a season on the mountain."
+        "heading": "Four steps to a day on the mountain."
       }
     },
     "retro_coming_soon": {
@@ -267,7 +267,7 @@
           "type": "item",
           "settings": {
             "title": "Weekend multi-day rates",
-            "tag": "Coming soon"
+            "tag": "Rent now"
           }
         }
       },
@@ -278,12 +278,14 @@
         "i4"
       ],
       "settings": {
-        "pill": "Get it Now!",
+        "pill": "★ Book Online",
         "heading": "Daily rentals are",
         "heading_accent": "HERE!",
-        "text": "Just need gear for a Saturday on Hood? Day and weekend rentals with online date booking are coming this winter. Get on the list and you'll book first.",
-        "show_signup": true,
-        "signup_label": "Notify Me"
+        "text": "Just need gear for a Saturday on Hood? Book your day or weekend rental online and pick it up in Beaverton.",
+        "show_signup": false,
+        "signup_label": "Notify Me",
+        "button_label": "Book Now",
+        "button_link": "/apps/rentals/book"
       }
     },
     "retro_faq": {
@@ -327,8 +329,8 @@
         "q6": {
           "type": "qa",
           "settings": {
-            "question": "When do daily rentals open?",
-            "answer": "Daily rentals are open at our shop. Skis & snowboards available for kids and adults."
+            "question": "How do I book a daily rental?",
+            "answer": "Book online any time, or stop by the shop. Pick your dates, choose your packages and sizes, then pick up in Beaverton."
           }
         }
       },
