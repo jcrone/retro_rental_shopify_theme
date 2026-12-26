@@ -130,17 +130,34 @@
             "button_label": "Book Now",
             "button_link": "/apps/rentals/book"
           }
+        },
+        "package_season": {
+          "type": "package",
+          "settings": {
+            "featured": true,
+            "flag": "",
+            "label": "Kids Season Rental",
+            "title": "Kids Season Package",
+            "subtitle": "Skis · Boots · Poles",
+            "features": "Junior skis sized to height & ability\nBoots fitted in store\nPoles included\nFree mid-season size exchange\nBindings tested & set to spec",
+            "product": "",
+            "price_text": "$179.99",
+            "price_suffix": "/ season",
+            "button_label": "Choose Sizes",
+            "button_link": "shopify://products/kids-season-rental-package"
+          }
         }
       },
       "block_order": [
+        "package_season",
         "package_CmpxtD",
         "package_UQrqwg",
         "package_TDN7CQ"
       ],
       "settings": {
         "pill": "★ The Packages",
-        "heading": "Ski and Ride all Day",
-        "text": "Pick your days and sizes online, then pick up in Beaverton. Return by 6:30 PM on your last day."
+        "heading": "Rent for a day or all winter",
+        "text": "Kids can keep their gear all season. For daily rentals, book your days online, pick up in Beaverton, and return by 6:30 PM on your last day."
       }
     },
     "retro_fitting": {
