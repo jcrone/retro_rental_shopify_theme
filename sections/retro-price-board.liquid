@@ -1,0 +1,103 @@
+{% comment %}
+  Price board: every rental and shop price in one list.
+  A "List title" block starts a new list; the price rows after it belong to it.
+{% endcomment %}
+<section class="bsr-board bsr-section">
+  <div class="bsr-wrap">
+    {%- if section.settings.pill != blank -%}
+      <span class="bsr-pill">{{ section.settings.pill }}</span>
+    {%- endif -%}
+    <h2 class="bsr-display">{{ section.settings.heading }}</h2>
+    <div class="bsr-board__panel">
+      {%- assign list_open = false -%}
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'group' -%}
+          {%- if list_open -%}</ul></div>{%- endif -%}
+          <div class="bsr-board__group" {{ block.shopify_attributes }}>
+            <h3 class="bsr-board__title">{{ block.settings.title }}</h3>
+            <ul class="bsr-board__list" role="list">
+          {%- assign list_open = true -%}
+        {%- elsif list_open -%}
+          <li class="bsr-board__row" {{ block.shopify_attributes }}>
+            <span class="bsr-board__item">
+              {%- if block.settings.link != blank -%}
+                <a class="bsr-board__name" href="{{ block.settings.link }}">{{ block.settings.name }}</a>
+              {%- else -%}
+                <span class="bsr-board__name">{{ block.settings.name }}</span>
+              {%- endif -%}
+              {%- if block.settings.detail != blank -%}
+                <span class="bsr-board__detail">{{ block.settings.detail }}</span>
+              {%- endif -%}
+            </span>
+            <span class="bsr-board__cost">
+              {%- if block.settings.price contains '$' -%}
+                <span class="bsr-board__fig"><b>{{ block.settings.price }}</b>{%- if block.settings.unit != blank -%}<small>{{ block.settings.unit }}</small>{%- endif -%}</span>
+              {%- else -%}
+                <span class="bsr-board__ask">{{ block.settings.price }}</span>
+              {%- endif -%}
+              {%- if block.settings.price_2 != blank -%}
+                <span class="bsr-board__fig"><b>{{ block.settings.price_2 }}</b>{%- if block.settings.unit_2 != blank -%}<small>{{ block.settings.unit_2 }}</small>{%- endif -%}</span>
+              {%- endif -%}
+            </span>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if list_open -%}</ul></div>{%- endif -%}
+      {%- if section.settings.button_label != blank and section.settings.button_link != blank -%}
+        <div class="bsr-board__foot">
+          {%- if section.settings.note != blank -%}<p>{{ section.settings.note }}</p>{%- endif -%}
+          <a class="bsr-btn bsr-btn--mustard" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+<style>
+  .bsr-board { background: var(--bsr-paper2); border-block: 3px solid var(--bsr-ink); }
+  .bsr-board .bsr-wrap > .bsr-display { margin: 0; font-size: clamp(29px, 3.6vw, 48px); line-height: 1; }
+  .bsr-board__panel { display: grid; grid-template-columns: 1fr 1fr; gap: 44px 64px; margin-top: 32px; padding: 44px; background: var(--bsr-teal2); color: var(--bsr-paper); border: 3px solid var(--bsr-ink); border-radius: 6px; box-shadow: 10px 10px 0 var(--bsr-orange); }
+  .bsr-board .bsr-board__title { margin: 0; padding-bottom: 12px; border-bottom: 4px solid var(--bsr-mustard); color: var(--bsr-paper); font-size: 24px; line-height: 1.1; }
+  .bsr-board__list { list-style: none; margin: 0; padding: 0; }
+  .bsr-board__row { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 16px 0; border-bottom: 1px dashed rgba(247,239,224,0.35); }
+  .bsr-board__item { display: grid; gap: 4px; }
+  .bsr-board__name { color: var(--bsr-paper); font-size: 18px; font-weight: 700; line-height: 1.25; }
+  a.bsr-board__name { text-decoration: underline; text-underline-offset: 4px; }
+  .bsr-board__detail { color: rgba(247,239,224,0.8); font-size: 14px; line-height: 1.4; }
+  .bsr-board__cost { flex-shrink: 0; display: flex; gap: 24px; text-align: right; }
+  .bsr-board__fig { display: grid; justify-items: end; align-content: start; gap: 4px; min-width: 52px; }
+  .bsr-board__cost b { color: var(--bsr-mustard); font-family: 'Archivo Black', 'Arial Black', Impact, sans-serif; font-weight: 400; font-size: 27px; line-height: 1; letter-spacing: 0; }
+  .bsr-board__cost small { color: var(--bsr-paper); font-size: 13px; line-height: 1.2; }
+  .bsr-board__ask { color: var(--bsr-mustard); font-size: 16px; font-weight: 700; }
+  .bsr-board__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+  .bsr-board__foot p { margin: 0; max-width: 60ch; color: var(--bsr-paper); font-size: 16px; line-height: 1.5; }
+  @media screen and (max-width: 749px) {
+    .bsr-board__cost { gap: 14px; }
+    .bsr-board__panel { grid-template-columns: 1fr; gap: 36px; padding: 26px 20px; box-shadow: 6px 6px 0 var(--bsr-orange); }
+  }
+</style>
+{% schema %}
+{
+  "name": "Retro price board",
+  "max_blocks": 30,
+  "settings": [
+    { "type": "text", "id": "pill", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "The price board" },
+    { "type": "textarea", "id": "note", "label": "Note beside the button" },
+    { "type": "text", "id": "button_label", "label": "Button" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "blocks": [
+    { "type": "group", "name": "List title", "settings": [ { "type": "text", "id": "title", "label": "Title", "default": "Rentals" } ] },
+    { "type": "row", "name": "Price row", "settings": [
+      { "type": "text", "id": "name", "label": "Name", "default": "Adult ski package" },
+      { "type": "text", "id": "detail", "label": "Detail" },
+      { "type": "text", "id": "price", "label": "Price", "default": "$45", "info": "Without a $ sign it shows as plain text, such as Ask us." },
+      { "type": "text", "id": "unit", "label": "Unit", "info": "For example a day" },
+      { "type": "text", "id": "price_2", "label": "Second price" },
+      { "type": "text", "id": "unit_2", "label": "Second unit" },
+      { "type": "url", "id": "link", "label": "Link" }
+    ] }
+  ],
+  "presets": [{ "name": "Retro price board", "blocks": [ { "type": "group" }, { "type": "row" } ] }]
+}
+{% endschema %}

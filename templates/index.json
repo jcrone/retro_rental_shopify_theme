@@ -332,7 +332,7 @@
         "q4": {
           "type": "qa",
           "settings": {
-            "question": "Where are is Beaverton Ski Rentals located?",
+            "question": "Where is Beaverton Ski Rentals located?",
             "answer": "8050 Nimbus Ave. Beaverton OR."
           }
         },
@@ -363,6 +363,156 @@
         "pill": "★ Questions",
         "heading": "Most Asked questions."
       }
+    },
+    "retro_price_board": {
+      "type": "retro-price-board",
+      "blocks": {
+        "ski": {
+          "type": "group",
+          "settings": {
+            "title": "Ski rentals"
+          }
+        },
+        "ski_jr": {
+          "type": "row",
+          "settings": {
+            "name": "Junior",
+            "price": "$30",
+            "unit": "1 day",
+            "price_2": "$45",
+            "unit_2": "2 days"
+          }
+        },
+        "ski_ad": {
+          "type": "row",
+          "settings": {
+            "name": "Adult",
+            "price": "$45",
+            "unit": "1 day",
+            "price_2": "$65",
+            "unit_2": "2 days"
+          }
+        },
+        "ski_pr": {
+          "type": "row",
+          "settings": {
+            "name": "Premium",
+            "price": "$55",
+            "unit": "1 day",
+            "price_2": "$75",
+            "unit_2": "2 days"
+          }
+        },
+        "sb": {
+          "type": "group",
+          "settings": {
+            "title": "Snowboard rentals"
+          }
+        },
+        "sb_jr": {
+          "type": "row",
+          "settings": {
+            "name": "Junior",
+            "price": "$30",
+            "unit": "1 day",
+            "price_2": "$45",
+            "unit_2": "2 days"
+          }
+        },
+        "sb_ad": {
+          "type": "row",
+          "settings": {
+            "name": "Adult",
+            "price": "$35",
+            "unit": "1 day",
+            "price_2": "$50",
+            "unit_2": "2 days"
+          }
+        },
+        "sb_pr": {
+          "type": "row",
+          "settings": {
+            "name": "Premium",
+            "price": "$40",
+            "unit": "1 day",
+            "price_2": "$60",
+            "unit_2": "2 days"
+          }
+        },
+        "svc": {
+          "type": "group",
+          "settings": {
+            "title": "Services"
+          }
+        },
+        "wax": {
+          "type": "row",
+          "settings": {
+            "name": "Wax",
+            "price": "$35"
+          }
+        },
+        "edge": {
+          "type": "row",
+          "settings": {
+            "name": "Wax and edge tune",
+            "price": "$50"
+          }
+        },
+        "sea": {
+          "type": "group",
+          "settings": {
+            "title": "All season"
+          }
+        },
+        "season": {
+          "type": "row",
+          "settings": {
+            "name": "Kids season package",
+            "detail": "Skis, boots and poles all winter",
+            "price": "$179.99",
+            "unit": "a season",
+            "link": "shopify://products/kids-season-rental-package"
+          }
+        },
+        "btest": {
+          "type": "row",
+          "settings": {
+            "name": "Binding test",
+            "price": "$25"
+          }
+        },
+        "badj": {
+          "type": "row",
+          "settings": {
+            "name": "Binding adjustment",
+            "price": "$25"
+          }
+        }
+      },
+      "block_order": [
+        "ski",
+        "ski_jr",
+        "ski_ad",
+        "ski_pr",
+        "sb",
+        "sb_jr",
+        "sb_ad",
+        "sb_pr",
+        "svc",
+        "wax",
+        "edge",
+        "btest",
+        "badj",
+        "sea",
+        "season"
+      ],
+      "settings": {
+        "heading": "The price board",
+        "note": "Book junior skis, adult skis and adult snowboards online. For premium gear or a junior snowboard, call 971-441-1004.",
+        "button_label": "Book Now",
+        "button_link": "/apps/rentals/book"
+      }
     }
   },
   "order": [
@@ -371,6 +521,7 @@
     "retro_stripes",
     "retro_facts",
     "retro_packages",
+    "retro_price_board",
     "retro_fitting",
     "retro_steps",
     "retro_coming_soon",
