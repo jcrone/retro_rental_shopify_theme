@@ -22,6 +22,14 @@
       if block.settings.show_dynamic_checkout and gift_card_recipient_feature_active == false
         assign show_dynamic_checkout = true
       endif
+
+      # Express buttons skip the required rental questions, so leave them off for rentals.
+      assign rental_questions = section.blocks | where: "type", "rental_questions" | first
+      if rental_questions
+        if rental_questions.settings.product_type == blank or rental_questions.settings.product_type == product.type
+          assign show_dynamic_checkout = false
+        endif
+      endif
     -%}
 
     <product-form

@@ -20,6 +20,7 @@ if (!customElements.get('product-form')) {
       onSubmitHandler(evt) {
         evt.preventDefault();
         if (this.submitButton.getAttribute('aria-disabled') === 'true') return;
+        if (!this.validateRentalQuestions()) return;
 
         this.handleErrorMessage();
 
@@ -118,6 +119,21 @@ if (!customElements.get('product-form')) {
 
             CartPerformance.measureFromEvent("add:user-action", evt);
           });
+      }
+
+      validateRentalQuestions() {
+        let firstInvalid = null;
+        Array.from(this.form.elements).forEach((field) => {
+          if (!field.matches("[data-rental-question][required]")) return;
+          const error = document.getElementById(`${field.id}-error`);
+          const missing = field.value.trim() === "";
+          field.toggleAttribute("aria-invalid", missing);
+          if (missing) field.setAttribute("aria-invalid", "true");
+          if (error) error.textContent = missing ? error.dataset.message : "";
+          if (missing && !firstInvalid) firstInvalid = field;
+        });
+        if (firstInvalid) firstInvalid.focus();
+        return !firstInvalid;
       }
 
       handleErrorMessage(errorMessage = false) {

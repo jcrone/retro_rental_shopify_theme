@@ -34,12 +34,6 @@
             "swatch_shape": "none"
           }
         },
-        "wow_product_options_product_option_WiWzfF": {
-          "type": "shopify://apps/wow-product-options/blocks/product_option/1fdbe2f6-2b53-4646-b8e5-0c0f47e39f41",
-          "settings": {
-            "product_Wow": "{{product}}"
-          }
-        },
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {}
@@ -60,6 +54,10 @@
           "settings": {
             "share_label": "Share"
           }
+        },
+        "rental_questions": {
+          "type": "rental_questions",
+          "settings": {}
         }
       },
       "block_order": [
@@ -67,7 +65,7 @@
         "title",
         "price",
         "variant_picker",
-        "wow_product_options_product_option_WiWzfF",
+        "rental_questions",
         "quantity_selector",
         "buy_buttons",
         "description",

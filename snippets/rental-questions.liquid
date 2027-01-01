@@ -1,0 +1,82 @@
+{% comment %}
+  Rental fitting questions. Answers are saved on the cart line and the order.
+  Required fields are checked in product-form.js before the item is added.
+
+  Accepts:
+  - product: {Object} product object.
+  - block: {Object} block with the question settings.
+  - product_form_id: {String} id of the add to cart form.
+  - section_id: {String} id of the section.
+{% endcomment %}
+{%- if block.settings.product_type == blank or product.type == block.settings.product_type -%}
+  <div class="rental-questions" {{ block.shopify_attributes }}>
+    {%- for i in (1..2) -%}
+      {%- liquid
+        if i == 1
+          assign label = block.settings.height_label
+          assign hint = block.settings.height_hint
+        else
+          assign label = block.settings.weight_label
+          assign hint = block.settings.weight_hint
+        endif
+        assign field_id = 'RentalQuestion-' | append: section_id | append: '-' | append: i
+      -%}
+      {%- if label != blank -%}
+        <div class="product-form__input">
+          <label class="form__label" for="{{ field_id }}">
+            {{ label | escape }} <span aria-hidden="true">*</span>
+          </label>
+          <div class="field">
+            <input
+              id="{{ field_id }}"
+              class="field__input rental-questions__input"
+              type="text"
+              name="properties[{{ label | escape }}]"
+              form="{{ product_form_id }}"
+              maxlength="40"
+              autocomplete="off"
+              required
+              aria-describedby="{{ field_id }}-hint {{ field_id }}-error"
+              data-rental-question
+            >
+          </div>
+          {%- if hint != blank -%}
+            <p class="caption rental-questions__hint" id="{{ field_id }}-hint">{{ hint | escape }}</p>
+          {%- endif -%}
+          <p class="rental-questions__error" id="{{ field_id }}-error" role="alert" data-message="{{ block.settings.required_message | escape }}"></p>
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+
+    {%- assign levels = block.settings.skill_options | newline_to_br | split: '<br />' -%}
+    {%- if block.settings.skill_label != blank and levels.size > 0 -%}
+      <div class="product-form__input product-form__input--dropdown">
+        <label class="form__label" for="RentalQuestion-{{ section_id }}-skill">
+          {{ block.settings.skill_label | escape }}
+        </label>
+        <div class="select">
+          <select
+            id="RentalQuestion-{{ section_id }}-skill"
+            class="select__select"
+            name="properties[{{ block.settings.skill_label | escape }}]"
+            form="{{ product_form_id }}"
+          >
+            {%- for level in levels -%}
+              {%- assign value = level | strip -%}
+              {%- if value != blank -%}
+                <option value="{{ value | escape }}">{{ value | escape }}</option>
+              {%- endif -%}
+            {%- endfor -%}
+          </select>
+          <span class="svg-wrapper">{{- 'icon-caret.svg' | inline_asset_content -}}</span>
+        </div>
+      </div>
+    {%- endif -%}
+  </div>
+  {%- style -%}
+    .rental-questions .rental-questions__input { padding: 0 1.5rem; }
+    .rental-questions .rental-questions__hint { margin: 0.5rem 0 0; }
+    .rental-questions .rental-questions__error { margin: 0.5rem 0 0; color: #b3261e; font-weight: 700; }
+    .rental-questions .rental-questions__error:empty { display: none; }
+  {%- endstyle -%}
+{%- endif -%}

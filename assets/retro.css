@@ -773,3 +773,17 @@ body::after {
   .card-wrapper .card { box-shadow: 5px 5px 0 var(--bsr-cocoa) !important; }
   .card__content::before, .card__content::after { display: none; }
 }
+
+/* Rental page fields and the "added to cart" popup: this store has no saved
+   color schemes, so set the outline and background here. */
+.product .select__select,
+.rental-questions .rental-questions__input {
+  border: 1px solid #6b5a50;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #3b2318;
+}
+.cart-notification {
+  background-color: #fff;
+  border-bottom: 3px solid #3b2318;
+}

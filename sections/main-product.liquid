@@ -492,6 +492,13 @@
                     block: block,
                     product_form_id: product_form_id
                   %}
+                {%- when 'rental_questions' -%}
+                  {% render 'rental-questions',
+                    product: product,
+                    block: block,
+                    product_form_id: product_form_id,
+                    section_id: section.id
+                  %}
                 {%- when 'buy_buttons' -%}
                   {%- render 'buy-buttons',
                     block: block,
@@ -878,6 +885,21 @@
       "type": "quantity_selector",
       "name": "t:sections.main-product.blocks.quantity_selector.name",
       "limit": 1
+    },
+    {
+      "type": "rental_questions",
+      "name": "Rental questions",
+      "limit": 1,
+      "settings": [
+        { "type": "text", "id": "product_type", "label": "Show on product type", "info": "Leave blank to show on every product.", "default": "Season Rental" },
+        { "type": "text", "id": "height_label", "label": "Height question", "default": "Height" },
+        { "type": "text", "id": "height_hint", "label": "Height hint", "default": "Example: 3 ft 10 in" },
+        { "type": "text", "id": "weight_label", "label": "Weight question", "default": "Weight" },
+        { "type": "text", "id": "weight_hint", "label": "Weight hint", "default": "Example: 45 lb" },
+        { "type": "text", "id": "required_message", "label": "Message when left blank", "default": "Please fill this in so we can fit the gear." },
+        { "type": "text", "id": "skill_label", "label": "Skill level question", "default": "Skill level" },
+        { "type": "textarea", "id": "skill_options", "label": "Skill level choices", "info": "One per line.", "default": "First Time\nBeginner\nIntermediate\nExpert" }
+      ]
     },
     {
       "type": "variant_picker",
