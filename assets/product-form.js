@@ -8,6 +8,11 @@ if (!customElements.get('product-form')) {
         this.form = this.querySelector('form');
         this.variantIdInput.disabled = false;
         this.form.addEventListener('submit', this.onSubmitHandler.bind(this));
+
+        // The product options app calls form.submit() itself after the normal submit
+        // event, which added every item twice. Route that call through this handler so
+        // one click is always one add to cart.
+        this.form.submit = () => this.onSubmitHandler(new Event('submit', { cancelable: true }));
         this.cart = document.querySelector('cart-notification') || document.querySelector('cart-drawer');
         this.submitButton = this.querySelector('[type="submit"]');
         this.submitButtonText = this.submitButton.querySelector('span');
@@ -20,6 +25,10 @@ if (!customElements.get('product-form')) {
       onSubmitHandler(evt) {
         evt.preventDefault();
         if (this.submitButton.getAttribute('aria-disabled') === 'true') return;
+        // Ignore a repeat submit of the same click, even if it arrives after the first finished.
+        const now = Date.now();
+        if (this.lastSubmitAt && now - this.lastSubmitAt < 1500) return;
+        this.lastSubmitAt = now;
 
         this.handleErrorMessage();
 
